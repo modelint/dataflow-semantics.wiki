@@ -12,6 +12,10 @@ Note that a Graph must have at least one Process and that a Process must have at
 
 And here's the second page:
 
+Here we see the domain separation between the data flow domain on the left and the metamodel domain on the right.
 
+Note that a Type (data type) in the metamodel maps to a Flow Specification in the data flow domain. Thus the data flow domain has no concept of data type. It just registers a name which could be a Type, or whatever the client domain wants to associate with the Flow.
+
+Remember that we can use the data flow domain with the metamodel, but that should not preclude other uses and potential client domains.
 
 [[images/whiteboards/dfd-concept-20.png]]
