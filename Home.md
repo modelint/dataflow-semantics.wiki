@@ -1,1 +1,1 @@
-Welcome to the dataflow-semantics wiki!
+Here you will find complete documentation of the data flow concept, models and resources.
