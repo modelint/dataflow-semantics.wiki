@@ -5,6 +5,7 @@
 ### Technical Notes
 
 [[Data Flow Concept Whiteboard]]
+[[Data Flow Concept Tech Note]]
 
 ---
 
