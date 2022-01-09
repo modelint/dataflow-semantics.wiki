@@ -18,7 +18,7 @@ Informal notes, anything from a photo of a napkin or whiteboard sketch to a neat
 
 | #   | Title | Author | Creation | Modification | Version | Native |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :----- |
-| 1   | [Data Flow Concept Whiteboard](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Dataflow-Concept-Tech-Note) | Leon Starr | 2022-1-8 | 2022-1-8 | 0.1.0 | reMarkable |  
+| 1   | [Data Flow Concept Whiteboard](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Dataflow-Concept-Tech-Note) | Leon Starr | 2022-1-8 | 2022-1-8 | 0.1.0 | whiteboard |  
 
      
 
