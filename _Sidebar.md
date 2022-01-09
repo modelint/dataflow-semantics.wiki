@@ -4,6 +4,8 @@
 
 ### Technical Notes
 
+---
+
 ### Class Model
 
 #### Classes
