@@ -4,9 +4,9 @@
 
 ### Technical Notes
 
-[[Data Flow Concept Whiteboard]]
+#### [[1 Data Flow Concept Whiteboard]](https://github.com/modelint/dataflow-semantics/wiki/Data-Flow-Concept-Whiteboard)
 
-[[Data Flow Concept Tech Note]]
+#### [[2 Data Flow Concept Tech Note]](https://github.com/modelint/dataflow-semantics/wiki/Data-Flow-Concept-Tech-Note)
 
 ---
 
