@@ -14,6 +14,10 @@
 
 #### [Class Diagram](https://github.com/modelint/dataflow-semantics/blob/main/dataflow-subsystem/dataflow-cd.pdf)
 
+#### [Revision 1](images/whiteboards/cd-sketch-10.png)
+#### [Revision 2](images/whiteboards/cd-sketch-20.png)
+
+
 #### Classes
 + [[Connection]]
 + [[Content]]
