@@ -12,4 +12,6 @@ The actual computation performed by any stamped out Process is defined in the cl
 ### Attributes
 #### Name
 
-**Type:** A name that describes the processing to be performed.
+A name that describes the processing to be performed.
+
+**Type:** Spec Name, based on String
