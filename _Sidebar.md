@@ -14,7 +14,7 @@
 
 ### Class Model
 
-#### [Spec Subsystem Class Diagram](https://github.com/modelint/dataflow-semantics/blob/main/spec-subsystem/spec-cd.pdf)
+#### [Specification Subsystem Class Diagram](https://github.com/modelint/dataflow-semantics/blob/main/spec-subsystem/spec-cd.pdf)
 
 #### Classes
 + [[Compatible Process]]
