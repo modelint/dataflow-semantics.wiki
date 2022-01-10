@@ -31,7 +31,9 @@ For class models, the **Other** column shows the relationship numbering range.
 
 | #   | Title | Author | Creation | Modification | Version | Native | Other |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :--    | :--   |
-| 1   | Data Flow Subsystem Class Model | Leon Starr | 2022-1-08 | 2021-1-9 | 0.1.0 | [Flatland]() | 1-50
+| 1   | Specification Subsystem Class Model | Leon Starr | 2022-1-08 | 2021-1-10 | 0.2.0 | [Flatland]() | 1-24
+| 2   | Graph Subsystem Class Model | Leon Starr | 2022-1-08 | 2021-1-10 | 0.1.0 | [Flatland]() | 24-49
+
 
 
   
