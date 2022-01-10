@@ -17,24 +17,19 @@
 #### [Spec Subsystem Class Diagram](https://github.com/modelint/dataflow-semantics/blob/main/spec-subsystem/spec-cd.pdf)
 
 #### Classes
-+ [[Connection]]
++ [[Compatible Process]]
 + [[Content]]
-+ [[Graph]]
-+ [[Input Port]]
++ [[Graph Interface]]
++ [[Graph Specification]]
 + [[Interface]]
-+ [[Port]]
-+ [[Process]]
-+ [[Output Port]]
-+ [[Process Definition]]
++ [[Process Interface]]
++ [[Process Specification]]
 
 #### Relationships
 + [[R1]]
 + [[R3]]
 + [[R4]]
 + [[R5]]
-+ [[R6]]
-+ [[R7]]
-+ [[R8]]
 
 ## Graph Subsystem
 
