@@ -12,7 +12,7 @@
 
 ### Class Model
 
-[Class Diagram](https://github.com/modelint/dataflow-semantics/blob/main/dataflow-subsystem/dataflow-cd.pdf)
+#### [Class Diagram](https://github.com/modelint/dataflow-semantics/blob/main/dataflow-subsystem/dataflow-cd.pdf)
 
 #### Classes
 + [[Process]]
