@@ -31,6 +31,8 @@
 + [[R4]]
 + [[R5]]
 
+---
+
 ## Graph Subsystem
 
 #### [Graph Subsystem Class Diagram](https://github.com/modelint/dataflow-semantics/blob/main/graph-subsystem/graph-cd.pdf)
@@ -60,4 +62,5 @@
 + [[R34]]
 
 ---
+
 ### [[Resources]]
