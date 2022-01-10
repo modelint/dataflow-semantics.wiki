@@ -15,12 +15,15 @@
 #### [Class Diagram](https://github.com/modelint/dataflow-semantics/blob/main/dataflow-subsystem/dataflow-cd.pdf)
 
 #### Classes
++ [[Connection]]
++ [[Content]]
++ [[Graph]]
++ [[Input Port]]
++ [[Interface]]
++ [[Port]]
 + [[Process]]
-+ [[Flow]]
-+ [[Input Flow]]
-+ [[Output Flow]]
-+ [[Flow Specification]]
-+ [[Process Specification]]
++ [[Output Port]]
++ [[Process Definition]]
 
 #### Relationships
 
