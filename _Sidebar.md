@@ -10,12 +10,11 @@
 
 ---
 
+## Specification Subsystem
+
 ### Class Model
 
 #### [Spec Subsystem Class Diagram](https://github.com/modelint/dataflow-semantics/blob/main/spec-subsystem/spec-cd.pdf)
-
-#### [Graph Subsystem Class Diagram](https://github.com/modelint/dataflow-semantics/blob/main/graph-subsystem/graph-cd.pdf)
-
 
 #### Classes
 + [[Connection]]
@@ -37,6 +36,33 @@
 + [[R7]]
 + [[R8]]
 
+## Graph Subsystem
+
+#### [Graph Subsystem Class Diagram](https://github.com/modelint/dataflow-semantics/blob/main/graph-subsystem/graph-cd.pdf)
+
+#### Classes
++ [[Connection]]
++ [[Flow]]
++ [[Graph]]
++ [[Graph Input]]
++ [[Graph Output]]
++ [[Graph Port]]
++ [[Process]]
++ [[Process Port]]
++ [[Process Input]]
++ [[Process Output]]
++ [[Socket]]
+
+#### Relationships
++ [[R25]]
++ [[R26]]
++ [[R27]]
++ [[R28]]
++ [[R29]]
++ [[R30]]
++ [[R31]]
++ [[R33]]
++ [[R34]]
 
 ---
 ### [[Resources]]
