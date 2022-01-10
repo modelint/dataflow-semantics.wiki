@@ -1,0 +1,7 @@
+Here we have a recipe for creating a particular kind of data flow Graph.
+
+Graph Specifications can be preconfigured (populated) for any potential client of our domain.
+
+Our specification allows the construction of Graphs with certain kinds of processes (Process Specifications) that may be included.
+
+The specification defines an external interface that applies to any Graphs created from the same specification.
