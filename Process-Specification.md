@@ -1,0 +1,3 @@
+Here we have a recipe for stamping out Processes, each with a standard interface performing the same computation.
+
+As an example...
