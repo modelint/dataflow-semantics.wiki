@@ -14,7 +14,7 @@
 
 #### [Spec Subsystem Class Diagram](https://github.com/modelint/dataflow-semantics/blob/main/spec-subsystem/spec-cd.pdf)
 
-#### [Graph Subsystem Class Diagram]()
+#### Graph Subsystem Class Diagram (not available yet)
 
 #### [Revision 1](images/whiteboards/cd-sketch-10.png)
 #### [Revision 2](images/whiteboards/cd-sketch-20.png)
