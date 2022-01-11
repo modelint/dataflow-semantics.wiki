@@ -6,9 +6,10 @@ Content flows either in or out of a Process Port, but never both ways.
 
 ### Identifiers
 1. Process + Graph + Process interface + Process spec
-2. Name + Process + Graph
 
 ### Attributes
 
 #### Name
-Each port 
+Each port is named uniquely local to the Process Port. The name should suggest the meaning or purpose of the conveyed Content.
+
+**Type:** Port Name, based on String
