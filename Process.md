@@ -17,4 +17,6 @@ Processes are numbered uniquely P1, P2, ... per Graph
 A name that describes the usage of the Process in the Graph's context.
 For example, Process P7 based on Process Specification `Create instance` might be named `Create Off Duty Air Traffic Controller`.
 
+Names are unique by Graph.
+
 **Type:** Process Name, based on String
