@@ -1,6 +1,6 @@
 A unit of computation or any work activity that may accept inputs and produce outputs is a _process_.
 
-We are primarily thinking in terms of computational processes, but really any kind of activity that takes input and produces output is legitimate.
+We are primarily thinking in terms of computational processes, but really any kind of activity that takes input and produces output is legitimate. A factory assembly process, for example.
 
 ### Identifiers
 1. ID + Graph
