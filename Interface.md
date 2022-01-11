@@ -15,11 +15,6 @@ Whether this is a Graph or Process level Interface.
 
 **Type:** `[ process | graph ]`
 
-#### Spec
-Either a Graph or Process Specification name (depending on the value of Level)
-
-**Type:** Spec Name, based on String
-
 #### Direction
 Which way the Content flows, into or out of the Process or Graph.
 
