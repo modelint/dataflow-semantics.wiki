@@ -1,0 +1,1 @@
+Data produced at by some output may branch to a number of inputs. This potentially branching output can be visualized as a Flow.
