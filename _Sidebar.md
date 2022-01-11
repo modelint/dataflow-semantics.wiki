@@ -47,8 +47,8 @@
 + [[Graph Port]]
 + [[Process]]
 + [[Process Port]]
-+ [[Process Input]]
-+ [[Process Output]]
++ [[Process Input Port]]
++ [[Process Output Port]]
 + [[Socket]]
 
 #### Relationships
