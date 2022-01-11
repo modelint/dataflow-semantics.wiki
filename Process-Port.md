@@ -9,3 +9,6 @@ Content flows either in or out of a Process Port, but never both ways.
 2. Name + Process + Graph
 
 ### Attributes
+
+#### Name
+Each port 
