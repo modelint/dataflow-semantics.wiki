@@ -41,6 +41,7 @@
 #### Classes
 + [[Case]]
 + [[Connection]]
++ [[Control Sequence]]
 + [[Flow]]
 + [[Graph]]
 + [[Graph Input Port]]
