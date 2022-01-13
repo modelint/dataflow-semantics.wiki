@@ -39,6 +39,7 @@
 #### [Graph Subsystem Class Diagram](https://github.com/modelint/dataflow-semantics/blob/main/graph-subsystem/graph-cd.pdf)
 
 #### Classes
++ [[Case]]
 + [[Connection]]
 + [[Flow]]
 + [[Graph]]
@@ -50,9 +51,11 @@
 + [[Process Input Port]]
 + [[Process Output Port]]
 + [[Socket]]
++ [[Switch]]
 
 #### Relationships
 + [[R25]]
++ [[R26]]
 + [[R27]]
 + [[R28]]
 + [[R29]]
@@ -60,6 +63,8 @@
 + [[R31]]
 + [[R33]]
 + [[R34]]
++ [[R35]]
++ [[R36]]
 
 ---
 
