@@ -10,4 +10,7 @@ Any Process dependent on a Case that is not selected will not be executed at all
 
 ### Attributes
 
-No non-referential attributes
+#### Name
+This name describes the decision to be made. Examples could be 'Heat check' or 'Position relative to floor' or maybe 'Altitude'
+
+**Type:** Switch Name, based on String
