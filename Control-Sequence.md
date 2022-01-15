@@ -3,7 +3,7 @@ Let's say that we have two Processes named A and B. A does not flow any Content 
 This sort of thing is depicted on a DFD as a dashed arrow from one Process to one or more other Processes.
 
 ### Identifiers
-1. From process + To Process
+1. From process + To Process + Graph
 
 ### Attributes
 
