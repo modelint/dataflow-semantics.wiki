@@ -1,4 +1,4 @@
-## R6
+## R6 / Generalization
 
 [[Port]] _is a_ [[Graph Port]] _or_ [[Process Port]]
 
