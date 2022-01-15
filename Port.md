@@ -11,6 +11,6 @@ Each port is given an identification value unique to its Graph.
 
 This attribute is necessary since the uniqueness of Process and Graph Ports is established differently. So when we consider them all together we need a different way to consistently tell them apart from one another.
 
-Example values are P1, P2, P3, ... numbered uniquely per Graph.
+Example values are `P1`, `P2`, `P3`, ... numbered uniquely per Graph.
 
 **Type:** Port ID, based on Nominal
