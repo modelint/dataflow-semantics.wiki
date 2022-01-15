@@ -5,7 +5,9 @@ When we stamp out a Process on a Graph, a Process Port must be created for each 
 Content flows either in or out of a Process Port, but never both ways.
 
 ### Identifiers
-1. Process + Graph + Process interface + Process spec
+1. Name + Process + Graph
+2. Port + Graph
+3. Port + Graph + Content (super id)
 
 ### Attributes
 
