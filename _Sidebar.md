@@ -20,6 +20,8 @@
 + [[Connection]]
 + [[Content]]
 + [[Control Sequence]]
++ [[Custom Process]]
++ [[Custom Process Port]]
 + [[Execution Dependency]]
 + [[Flow]]
 + [[Graph]]
@@ -34,6 +36,8 @@
 + [[Process Output Port]]
 + [[Process Specification]]
 + [[Socket]]
++ [[Standard Process]]
++ [[Standard Process Port]]
 + [[Switch]]
 
 #### Relationships
