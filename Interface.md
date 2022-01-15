@@ -1,7 +1,7 @@
-An input or output on either a Process or a Graph.
+An predefined and required input or output on a Standard Process.
 
 ### Identifiers
-1. Name + Level + Spec
+1. Name + Process spec
 
 ### Attributes
 
@@ -10,12 +10,7 @@ A descriptive name that describes the purpose of the Interface.
 
 **Type:** Interface Name, based on String
 
-#### Level
-Whether this is a Graph or Process level Interface.
-
-**Type:** `[ process | graph ]`
-
 #### Direction
-Which way the Content flows, into or out of the Process or Graph.
+Which way the Content flows, into or out of the Standard Process.
 
 **Type:** `[ input | output ]`
