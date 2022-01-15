@@ -7,4 +7,3 @@ A Graph can be told to execute on its aggregate inputs and produce an aggregate 
 ### Identifiers
 
 1. Name
-2. Name + Graph spec (super-identifier to enforce constraint on [[R31]])
