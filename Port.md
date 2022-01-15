@@ -13,4 +13,4 @@ This attribute is necessary since the uniqueness of Process and Graph Ports is e
 
 Example values are `P1`, `P2`, `P3`, ... numbered uniquely per Graph.
 
-**Type:** Port ID, based on Nominal
+**Type:** Port ID in the format `P<n>`, based on Nominal
