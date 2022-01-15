@@ -5,7 +5,7 @@ A simple if then decision, for example, would choose between a true or false cas
 A choice of traffic signal color could result in red, yellow or green Cases.
 
 ### Identifiers
-1. Name + Deciding process + Deciding process spec + Graph
+1. Name + Switch + Deciding process + Graph
 
 ### Attributes
 
