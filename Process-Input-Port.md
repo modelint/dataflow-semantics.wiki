@@ -1,7 +1,8 @@
 Content is consumed at a Process Input Port.
 
 ### Identifiers
-1. Process + Graph + Process interface + Process spec
+1. Port + Graph
+2. Port + Graph + Content (super id)
 
 ### Attributes
 
