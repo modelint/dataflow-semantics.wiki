@@ -2,7 +2,7 @@ Data produced at by some output may branch to a number of inputs. This potential
 
 ### Identifiers
 1. Output port + Graph
-2. Output port + Graph + Content (superkey)
+2. Output port + Graph + Content (super id)
 
 ### Attributes
 
