@@ -10,7 +10,7 @@
 
 ---
 
-## Specification Subsystem
+## DEPRECATED Specification Subsystem
 
 ### Class Model
 
@@ -20,7 +20,6 @@
 + [[Compatible Process]]
 + [[Content]]
 + [[Graph Interface]]
-+ [[Graph Specification]]
 + [[Interface]]
 + [[Process Interface]]
 + [[Process Specification]]
@@ -48,6 +47,7 @@
 + [[Graph Input Port]]
 + [[Graph Output Port]]
 + [[Graph Port]]
++ [[Graph Specification]]
 + [[Process]]
 + [[Process Port]]
 + [[Process Input Port]]
