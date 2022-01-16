@@ -16,4 +16,6 @@ Then we ask ourselves what rules and constraints apply to Stores. For example, w
 
 [[images/whiteboards/store-concept-20.png]]
 
+Finally, we sketch out a candidate class diagram update that appears to satisfy these constraints without mucking our existing model too much.
+
 [[images/whiteboards/store-concept-30.png]]
