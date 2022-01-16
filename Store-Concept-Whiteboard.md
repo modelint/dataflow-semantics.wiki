@@ -12,7 +12,7 @@ First let's sketch some example usages using the Shlaer-Mellor action metamodel 
 
 [[images/whiteboards/store-concept-10.png]]
 
-
+Then we ask ourselves what rules and constraints apply to Stores. For example, we won't allow a flow from one Store to another without an intermediate Process.
 
 [[images/whiteboards/store-concept-20.png]]
 
