@@ -8,7 +8,11 @@ And, of course, other potential applications may have good uses for DFD Stores.
 
 So let's ponder how to integrate a Store class into our existing dataflow-semantics domain with some initial whiteboards.
 
+First let's sketch some example usages using the Shlaer-Mellor action metamodel client.
+
 [[images/whiteboards/store-concept-10.png]]
+
+
 
 [[images/whiteboards/store-concept-20.png]]
 
