@@ -39,9 +39,12 @@
 + [[Process Output Port]]
 + [[Process Specification]]
 + [[Socket]]
++ [[Source]]
 + [[Standard Process]]
 + [[Standard Process Port]]
++ [[Store]]
 + [[Switch]]
++ [[Store Update]]
 
 #### Relationships
 + [[R1]]
@@ -50,6 +53,10 @@
 + [[R4]]
 + [[R5]]
 + [[R6]]
++ [[R7]]
++ [[R8]]
++ [[R9]]
++ [[R10]]
 + [[R11]]
 + [[R12]]
 + [[R25]]
