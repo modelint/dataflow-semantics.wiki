@@ -19,3 +19,10 @@ Then we ask ourselves what rules and constraints apply to Stores. For example, w
 Finally, we sketch out a candidate class diagram update that appears to satisfy these constraints without mucking our existing model too much.
 
 [[images/whiteboards/store-concept-30.png]]
+
+#### Update Jan 17, 2022
+
+Realized that the constraints are finer grained as the updated model still doesn't quite capture the rules and allows some illegal cases. Here, then is the definitive set of legal connections.
+
+[[images/whiteboards/store-concept-40.png]]
+
