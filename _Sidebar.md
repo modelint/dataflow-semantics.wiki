@@ -44,8 +44,6 @@
 + [[Standard Process]]
 + [[Standard Process Port]]
 + [[Store]]
-+ [[Store Read Access]]
-+ [[Store Write Access]]
 + [[Switch]]
 + [[Store Update]]
 
