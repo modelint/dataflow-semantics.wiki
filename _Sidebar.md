@@ -10,6 +10,8 @@
 
 #### [3 Store Concept Whiteboard](https://github.com/modelint/dataflow-semantics/wiki/Store-Concept-Whiteboard)
 
+#### [4 Flow Constraint Analysis Whiteboard](https://github.com/modelint/dataflow-semantics/wiki/Flow-constraint-concept-whiteboard)
+
 ---
 
 ## Graph Subsystem
