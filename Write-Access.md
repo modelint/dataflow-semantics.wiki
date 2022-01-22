@@ -1,4 +1,4 @@
-A _store write access_ represents the flow of Content from a Process into a Store.
+A _write access_ represents the flow of Content from a Process into a Store.
 
 It is the client's responsibility to ensure that the Content is compatible with the Store's internal structure since Store content is opaque to the dataflow domain.
 
