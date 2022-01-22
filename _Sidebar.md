@@ -21,7 +21,6 @@
 #### Classes
 + [[Case]]
 + [[Compatible Process]]
-+ [[Connection]]
 + [[Content]]
 + [[Control Sequence]]
 + [[Custom Process]]
