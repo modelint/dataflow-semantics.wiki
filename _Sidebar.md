@@ -45,7 +45,6 @@
 + [[Standard Process Port]]
 + [[Store]]
 + [[Switch]]
-+ [[Store Update]]
 
 #### Relationships
 + [[R1]]
