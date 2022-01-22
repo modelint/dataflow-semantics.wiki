@@ -40,7 +40,6 @@
 + [[Process Input Port]]
 + [[Process Output Port]]
 + [[Process Specification]]
-+ [[Socket]]
 + [[Standard Process]]
 + [[Standard Process Port]]
 + [[Store]]
