@@ -77,4 +77,31 @@
 
 ---
 
+## Flow Subsystem
+
+#### [Flow Subsystem Class Diagram](https://github.com/modelint/dataflow-semantics/blob/main/flow-subsystem/flow-cd.pdf)
+
+#### Classes
+
++ [[External Input]]
++ [[External Output]]
++ [[External Process Input]]
++ [[Flow]]
++ [[Process Connection]]
++ [[Process Input Port]]
++ [[Process Output Port]]
++ [[Read Access]]
++ [[Write Access]]
+
+#### Relationships
++ [[R50]]
++ [[R51]]
++ [[R52]]
++ [[R53]]
++ [[R54]]
++ [[R55]]
++ [[R56]]
+
+---
+
 ### [[Resources]]
