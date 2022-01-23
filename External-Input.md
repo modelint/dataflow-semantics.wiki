@@ -1,8 +1,9 @@
 Content enters a Graph at an External Input from some unknown external source.
 
 ### Identifiers
-1. Graph + Port
-1. Graph + Graph interface + Graph spec (super-id)
+1. Name + Graph
+2. Name + Graph + Content (super-id)
+3. Source + Graph
 
 ### Attributes
 
