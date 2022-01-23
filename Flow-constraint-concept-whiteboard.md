@@ -1,3 +1,5 @@
+_mint.dataflow.tn.4 / Leon Starr / Version 0.2.0_
+
 Realized that it's just not possible to nail all the connection and content constraints without considering each type of connection independently.  Here are the whiteboards I used to work all this out:
 
 First I wanted to ensure that I was considering every possible connection on the data flow diagram. Key: EI/EO are external I/O to the graph represented by DFD rectangles. PI/PO are the input and output ports on Processes and S refers to the Store symbol (representing a Shlaer-Mellor class, for example)  This led to the identification of only five connection types each with its own possible rules for connecting and ensuring common content.
