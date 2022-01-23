@@ -1,11 +1,11 @@
 A source of data that may flow into a Process Input Port.
 
 ### Identifiers
-1. Source + Graph
+1. ID + Graph
 
 ### Attributes
 
-#### Source
+#### ID
 
 A unique ID making it possible to gather together a variety of input sources each with disparate methods of unique identification.
 
