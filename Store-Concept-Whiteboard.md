@@ -1,3 +1,5 @@
+_mint.dataflow.tn.3 / Leon Starr / Version 0.2.0_
+
 Initially it seemed like we could do away with the DFD store symbol (and semantic) entirely by simply hiding the concept inside the Process definitions.
 
 For example, in Shlaer-Mellor metamodel activities, stores are not needed to illustrate transient variables since the flows themselves represent those variables.
