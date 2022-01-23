@@ -1,9 +1,14 @@
-Data produced at by some output may branch to a number of inputs. This potentially branching output can be visualized as a Flow.
+A source of data that may flow into a Process Input Port.
 
 ### Identifiers
-1. Output port + Graph
-2. Output port + Graph + Content (super id)
+1. Source + Graph
 
 ### Attributes
 
-No non-referential attributes
+#### Source
+
+A unique ID making it possible to gather together a variety of input sources each with disparate methods of unique identification.
+
+Example values are: SRC<1>, SRC<2>, ...
+
+**Type:** Source ID, based on Nominal
