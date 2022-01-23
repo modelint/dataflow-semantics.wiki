@@ -20,8 +20,8 @@ Informal notes, anything from a photo of a napkin or whiteboard sketch to a neat
 | :-: | :---- | :----- | :------- | :----------- | :------ | :----- |
 | 1   | [Data Flow Concept Whiteboard](https://github.com/modelint/dataflow-semantics/wiki/Data-Flow-Concept-Whiteboard) | Leon Starr | 2022-1-8 | 2022-1-8 | 0.1.0 | whiteboard |  
 | 2   | [Data Flow Concept Tech Note](https://github.com/modelint/dataflow-semantics/wiki/Data-Flow-Concept-Tech-Note) | Leon Starr | 2022-1-9 | 2022-1-9 | 0.1.0 | wiki |
-| 3   | [Store Concept Whiteboard](https://github.com/modelint/dataflow-semantics/wiki/Store-Concept-Whiteboard) | Leon Starr | 2022-1-16 | 2022-1-17 | 0.1.0 | wiki |
-| 4   | [Flow Constraint Analysis Whiteboard](https://github.com/modelint/dataflow-semantics/wiki/Flow-constraint-concept-whiteboard) | Leon Starr | 2022-1-17 | 2022-1-21 | 0.1.0 | wiki |
+| 3   | [Store Concept Whiteboard](https://github.com/modelint/dataflow-semantics/wiki/Store-Concept-Whiteboard) | Leon Starr | 2022-1-16 | 2022-1-17 | 0.2.0 | wiki |
+| 4   | [Flow Constraint Analysis Whiteboard](https://github.com/modelint/dataflow-semantics/wiki/Flow-constraint-concept-whiteboard) | Leon Starr | 2022-1-17 | 2022-1-21 | 0.2.0 | wiki |
 
 
      
