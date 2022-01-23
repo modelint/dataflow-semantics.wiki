@@ -9,6 +9,6 @@ A source of data that may flow into a Process Input Port.
 
 A unique ID making it possible to gather together a variety of input sources each with disparate methods of unique identification.
 
-Example values are: SRC<1>, SRC<2>, ...
+Example values are: PSRC<1>, PSRC<2>, ...
 
 **Type:** Source ID, based on Nominal
