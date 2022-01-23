@@ -31,7 +31,8 @@ For class models, the **Other** column shows the relationship numbering range.
 
 | #   | Title | Author | Creation | Modification | Version | Native | Other |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :--    | :--   |
-| 2   | [Graph Subsystem <br> Class Model](https://github.com/modelint/dataflow-semantics/tree/main/graph-subsystem) | Leon Starr | 2022-1-08 | 2021-1-14 | 0.4.0 | Flatland | 1-49
+| 1   | [Flow Subsystem <br> Class Model](https://github.com/modelint/dataflow-semantics/tree/main/flow-subsystem) | Leon Starr | 2022-1-21 | 2021-1-22 | 0.2.4 | Flatland | 50-74
+| 2   | [Graph Subsystem <br> Class Model](https://github.com/modelint/dataflow-semantics/tree/main/graph-subsystem) | Leon Starr | 2022-1-08 | 2021-1-22 | 0.6.4 | Flatland | 1-49
 
 
 
