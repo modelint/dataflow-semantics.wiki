@@ -26,7 +26,6 @@
 + [[Custom Process]]
 + [[Custom Process Port]]
 + [[Execution Dependency]]
-+ [[Flow]]
 + [[Graph]]
 + [[External Input]]
 + [[External Output]]
