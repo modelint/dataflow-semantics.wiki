@@ -1,0 +1,1 @@
+An output from one Process is fed to the input of another Process
