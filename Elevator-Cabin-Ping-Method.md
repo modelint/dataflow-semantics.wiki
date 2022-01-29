@@ -1,1 +1,3 @@
 To help validate the data flow semantics models as well as the [Shlaer-Mellor Metamodel](https://github.com/modelint/shlaer-mellor-metamodel/wiki), we diagram out some action language taken from the [Elevator 3 Case Study](https://github.com/modelint/elevator).
+
+To follow this example, you will need to take a look at the Elevator Class Model and the Cabin.Ping method action language. For convenience, we'll copy them here.
