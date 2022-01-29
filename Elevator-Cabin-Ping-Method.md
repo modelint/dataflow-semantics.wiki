@@ -16,5 +16,7 @@ The goal of the ping method is to scan in the requested direction and choose the
 
 #### An example
 
+Here we imagine a single [Shaft](https://github.com/modelint/elevator/wiki/Shaft) providing service to some [Bank](https://github.com/modelint/elevator/wiki/Bank) with 10 [Shaft Levels](https://github.com/modelint/elevator/wiki/Shaft-Level).
+
 [[images/tn5-10.png]]
 
