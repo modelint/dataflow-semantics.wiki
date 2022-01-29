@@ -16,3 +16,5 @@ The goal of the ping method is to scan in the requested direction and choose the
 
 #### An example
 
+[[images/tn-5-10.png]]
+
