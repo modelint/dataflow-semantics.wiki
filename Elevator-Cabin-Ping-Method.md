@@ -18,5 +18,9 @@ The goal of the ping method is to scan in the requested direction and choose the
 
 Here we imagine a single [Shaft](https://github.com/modelint/elevator/wiki/Shaft) providing service to some [Bank](https://github.com/modelint/elevator/wiki/Bank) with 10 [Shaft Levels](https://github.com/modelint/elevator/wiki/Shaft-Level).
 
+Each [Floor](https://github.com/modelint/elevator/wiki/Floor) has a name and a vertical height. The circle cross symbol indicates a stop request and the circled black arrow indicates a pending [Floor Service](https://github.com/modelint/elevator/wiki/Floor-Service).
+
+Given that we will invoke the Ping method on the instance of Cabin in Shaft `S1`, Ping should return `Shaft Level [Shaft: S1, Floor:7]` as the nearest requested destination above the Cabin's current location at Floor `4`.
+
 [[images/tn5-10.png]]
 
