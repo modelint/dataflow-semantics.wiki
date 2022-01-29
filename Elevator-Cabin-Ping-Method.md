@@ -11,3 +11,8 @@ In the elevator application, a _stop request_ represents a numbered button push 
 A _floor service_ is requested from outside the cabin by a passenger waiting at some floor wanting to go in a particular direction.
 
 Look at the class diagram and you will see that stop requests for a given cabin correspond to the set of [Accessible Shaft Level](https://github.com/modelint/elevator/wiki/Accessible-Shaft-Level) instances with a `Stop requested` attribute set to `true`.
+
+The goal of the ping method is to scan in the requested direction and choose the closest stop call or floor service in the SAME direction. If, for example, the requested direction is `up`, we want the nearest requested destination at or above the Cabin's current floor where either a stop is requested or there is an active up floor service request or both.
+
+#### An example
+
