@@ -24,3 +24,11 @@ Given that we will invoke the Ping method on the instance of Cabin in Shaft `S1`
 
 [[images/tn5-10.png]]
 
+Before diving into the data flow diagram, it might be good time to scan the [action language](https://github.com/modelint/elevator/blob/main/elevator-management/class-methods/cabin/ping.scrall).
+
+### The DFD
+
+We now attempt to construct the data flow diagram represented by this action language.
+
+[[images/tn5-20.png]]
+
