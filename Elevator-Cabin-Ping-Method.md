@@ -1,0 +1,1 @@
+To help validate the data flow semantics models as well as the Shlaer-Mellor Action Metamodel, we diagram out some action language taken from the Elevator 3 Case Study.
