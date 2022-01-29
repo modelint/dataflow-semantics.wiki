@@ -2,7 +2,7 @@ To help validate the data flow semantics models as well as the [Shlaer-Mellor Me
 
 To follow this example, you will need to take a look at the [Elevator Class Diagram](https://github.com/modelint/elevator/blob/main/elevator-management/class-diagram/ev-cd.pdf) and the [Cabin.Ping method action language](https://github.com/modelint/elevator/blob/main/elevator-management/class-methods/cabin/ping.scrall).
 
-### Overview of the ping method
+#### Overview of the ping method
 
 The ping method scans for requested floor destinations either above the [Cabin's](https://github.com/modelint/elevator/wiki/Cabin) current floor or below it. A direction of up or down is supplied as an input parameter to the method. Think of a submarine sonar ping that returns targets. That's why it's called 'ping'. But in this case we are pinging for requested stops and floors.
 
