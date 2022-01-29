@@ -30,5 +30,7 @@ Before diving into the data flow diagram, it might be good time to scan the [act
 
 We now attempt to construct the data flow diagram represented by this action language.
 
+To make sense of the peculiar notation (weird little forks and odd arrows on data flows and such), please [consult this note](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Data-Flow-Semantics-Tech-Note) in the Shlaer Mellor action metamodel.
+
 [[images/tn5-20.png]]
 
