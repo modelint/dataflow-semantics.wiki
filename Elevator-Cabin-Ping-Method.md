@@ -2,4 +2,10 @@ To help validate the data flow semantics models as well as the [Shlaer-Mellor Me
 
 To follow this example, you will need to take a look at the [Elevator Class Diagram](https://github.com/modelint/elevator/blob/main/elevator-management/class-diagram/ev-cd.pdf) and the [Cabin.Ping method action language](https://github.com/modelint/elevator/blob/main/elevator-management/class-methods/cabin/ping.scrall).
 
-The ping method scans for requested floor destinations either above the Cabin's current floor or below it. A direction of up or down is supplied as an input parameter to the method.
+The ping method scans for requested floor destinations either above the Cabin's current floor or below it. A direction of up or down is supplied as an input parameter to the method. Think of a submarine sonar ping that returns targets. That's why it's called 'ping'. But in this case we are pinging for requested stops and floors.
+
+In the elevator application, a _stop request_ represents a numbered button push from inside the cabin. A passenger may request to stop at one or more floors from inside the cabin.
+
+A _floor service_ is requested from outside the cabin by a passenger waiting at some floor wanting to go in a particular direction.
+
+Look at the class diagram and you will see that stop requests for a given cabin correspond to the set of [Accessible Shaft Level](https://github.com/modelint/elevator/wiki/Accessible-Shaft-Level) instances with a `Stop requested` attribute set to `true`.
