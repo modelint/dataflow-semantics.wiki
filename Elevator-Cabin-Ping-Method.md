@@ -32,5 +32,7 @@ We now attempt to construct the data flow diagram represented by this action lan
 
 To make sense of the peculiar notation (weird little forks and odd arrows on data flows and such), please [consult this note](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Data-Flow-Semantics-Tech-Note) in the Shlaer Mellor action metamodel.
 
+Also, that process titled `Define criteria` that you see scattered about takes the input shown on the DFD and provides that to a predicate building domain (not modeled) which makes it possible to define complex predicates using the input which is then mapped back to the client domain, Shlaer-Mellor metamodel, in this case.
+
 [[images/tn5-20.png]]
 
