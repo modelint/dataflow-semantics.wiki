@@ -74,6 +74,7 @@
 
 #### Classes
 
++ [[Conditional Input]]
 + [[External Input]]
 + [[External Output]]
 + [[External Process Input]]
@@ -82,6 +83,7 @@
 + [[Process Input Source]]
 + [[Process Output Port]]
 + [[Read Access]]
++ [[Switched Input Set]]
 + [[Write Access]]
 
 #### Relationships
@@ -92,6 +94,7 @@
 + [[R54]]
 + [[R55]]
 + [[R56]]
++ [[R57]]
 
 ---
 
